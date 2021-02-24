@@ -10,9 +10,12 @@ Jeder Angular Workspace beginnt mit `ng new MyApp`. Ein unterschätzter Paramete
 
 Nächster Schritt: Angular ist noch nicht wirklich dazu bereit, ein Projekt komplett mit seinen Abhängigkeiten zu übersetzen. Man muss manuell erst die nötigen Libraries übersetzen, damit die im dist-Verzeichnis liegen, bevor man dann die App übersetzt.Wenn man aktiv an einer Library arbeitet, kann das schon echt nervig sein. Man startet den Watcher auf der Library (wartet den ersten Durchlauf ab), startet dann einen zweiten Watcher für die App und hofft, dass das alles halbwegs ineinander greift. Meist geht es, ab und an muss man die Watcher einfach mal neustarten, weil die sich verhaspeln. Das passiert häufiger, wenn man neue Dateien, Module usw. erstellt.
 
+> Was meinst du hier mit "übersetzen"?
+
 ## nx
 
-Vor kurzem hab ich nx entdeckt und es schon erfolgreich in einem anderen Projekt integriert. Unsere Projekte will ich auch noch umstellen. Die organisieren den Workspace etwas anders, pflegen die Abhängigkeiten der Projekte untereinander und man kann mit einem Befehl alle Abhängigkeiten in einem Rutsch kompilieren. Außerdem haben die einen guten Buildcache. Wenn du also einen neuen Workspace startest, solltest du das in Betracht ziehen.Ein lustiges Goodie: du arbeitest in einem Branch an einem neuen Feature und hast überall kleine Änderungen gemacht. Natürlich willst du die Tests laufen lassen, damit du sicher sein kannst, nichts kaputt gemacht zu haben. Nx kann herausfinden, welche Stellen du im Vergleich zum main-Branch angefasst hast und welche Tests das betrifft und kann dann nur die Tests ausführen, die betroffen sind. Hilft beim inner-dev-loop.
+Vor kurzem hab ich nx entdeckt und es schon erfolgreich in einem anderen Projekt integriert. Unsere Projekte will ich auch noch umstellen. Die organisieren den Workspace etwas anders, pflegen die Abhängigkeiten der Projekte untereinander und man kann mit einem Befehl alle Abhängigkeiten in einem Rutsch kompilieren. Außerdem haben die einen guten Buildcache. Wenn du also einen neuen Workspace startest, solltest du das in Betracht ziehen. Ein lustiges Goodie: du arbeitest in einem Branch an einem neuen Feature und hast überall kleine Änderungen gemacht. Natürlich willst du die Tests laufen lassen, damit du sicher sein kannst, nichts kaputt gemacht zu haben. Nx kann herausfinden, welche Stellen du im Vergleich zum main-Branch angefasst hast und welche Tests das betrifft und kann dann nur die Tests ausführen, die betroffen sind. Hilft beim inner-dev-loop.
+
 https://nx.dev/angular
 
 ## bundle size & caching
@@ -24,7 +27,7 @@ https://blog.angular-university.io/angular-service-worker/
 
 ## ts configuration
 
-Wenn man neustartet, sind "strict templates" ein Muss. Komplettes Typechecking in Templates - welch Wohltat.
+Wenn man neu startet, sind "strict templates" ein Muss. Komplettes Typechecking in Templates - welch Wohltat.
 
 https://angular.io/guide/template-typecheck
 
