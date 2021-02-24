@@ -72,6 +72,9 @@ const initialState: SomeState = {
 const store = new Store<SomeState>(initialState);
 ```
 
+[Ausführlicheres Beispiel](https://gist.github.com/mertenhanisch/7c5e084bd75d50cbaac26a23b07c0f78)
+
+
 ## Action
 
 Eine Action beschreibt eine State-Änderung - sie besteht mindestens aus einem Action-Type (ist in der pragmatischen Umsetzung nicht enthalten, dafür werden einfach die Namen der Funktionen benutzt, die eine Action erstellen) und optional aus einer Payload, die für die Änderung wichtig ist. Eine Action ist also erst mal ein einfaches Datenobjekt.
