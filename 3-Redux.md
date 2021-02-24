@@ -187,7 +187,7 @@ const responseLoader = (store: Store<SomeState>, service: SomeService): Subscrip
           return EMPTY;
         }))))
     .subscribe({
-      next; (response) => {
+      next: (response) => {
         store.dispatch(responseLoaded(response));
       },
       error: (error: any) => {
