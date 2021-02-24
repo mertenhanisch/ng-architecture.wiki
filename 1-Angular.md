@@ -11,6 +11,7 @@ Jeder Angular Workspace beginnt mit `ng new MyApp`. Ein unterschätzter Paramete
 Nächster Schritt: Angular ist noch nicht wirklich dazu bereit, ein Projekt komplett mit seinen Abhängigkeiten zu übersetzen. Man muss manuell erst die nötigen Libraries übersetzen, damit die im dist-Verzeichnis liegen, bevor man dann die App übersetzt.Wenn man aktiv an einer Library arbeitet, kann das schon echt nervig sein. Man startet den Watcher auf der Library (wartet den ersten Durchlauf ab), startet dann einen zweiten Watcher für die App und hofft, dass das alles halbwegs ineinander greift. Meist geht es, ab und an muss man die Watcher einfach mal neustarten, weil die sich verhaspeln. Das passiert häufiger, wenn man neue Dateien, Module usw. erstellt.
 
 > Was meinst du hier mit "übersetzen"?
+> => kompilieren
 
 ## nx
 
